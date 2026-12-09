@@ -29,4 +29,4 @@ Each agent is an importable AIAS export JSON that was built, imported and run ag
 
 - Several agents are produced by a `generate.js` script that clones a known-good export and rewrites the nodes. Those scripts read a reference export; adjust the path at the top of each.
 - All pod hostnames, recipient emails and credentials were removed. Replace `alerts@example.com` and `your-pod.example.oraclecloud.com` with your own values.
-- Companion repos: [`fusion-ai-skills`](https://github.com/mitchellkunar-cmd/fusion-ai-skills) (the Claude Code skills used to build these) and [`ai-agent-builder`](https://github.com/mitchellkunar-cmd/ai-agent-builder) (web app that generates AIAS JSON).
+- Companion repos: [`fusion-ai-skills`](https://github.com/mitchellkunar-cmd/fusion-ai-skills) (the Claude Code skills used to build these) and the [AIAS Workflow Builder Platform](https://github.com/mitchellkunar-cmd/aias-workflow-builder) (web app that generates AIAS JSON).
